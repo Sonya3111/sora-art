@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>Главная</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="header-top container">
+            <div class="logo">Кравченко Софья</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="price.html">Услуги</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="hero-section">
+            <img src="photo/вебдиз.баннер.png" alt="баннер" class="hero-image">
+            <div class="hero-content">
+                <a href="портфолио.html" class="hero-button">Перейти к портфолио</a>
+            </div>
+        </div>
+            <h1 id="about" class="section-title">Информация о художнике</h1>
+            <div class="about-artist">
+                <div class="about-artist-tabs">
+                    <button class="active">Концепт-арт</button>
+                    <button>2D Иллюстрация</button>
+                </div>
+
+                <div class="about-artist-content">
+                    <div class="artist-info">
+                        <div class="cat-illustration">
+                            <img src="photo/гиф.gif" alt="гиф">
+                        </div>
+                    </div>
+                    <div class="artist-info-right">
+                        <div class="info-block">
+                            <p>Привет! Я Соня - 2D художник. Сейчас я нахожусь на 2 курсе обучения в СПбГУПТД по специальности художник анимации и компьютерной графики.</p>
+                            <p>В своей работе я использую такие программы как Adobe Photoshop, Adobe Illustrator. А также Crita и Go paint для создания атмосферных иллюстраций и концепт-артов.</p>
+                            <p>Ищу возможности для сотрудничества и новых проектов!</p>
+                        </div>
+                        <div class="info-block">
+                            <p>Сейчас я нахожусь только в начале своего пути, но горю своим делом и готова вкладывать душу в каждый заказ.</p>
+                            <p>С примерами моих работ вы можете ознакомиться в социальных сетях или моем портфолио.</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://vk.com/casus_3111" target="_blank" aria-label="VK"><img src="photo/VK.png" alt="VK"></a>
+                            <a href="https://pin.it/43z5P8RSj" target="_blank" aria-label="Pinterest"><img src="photo/пин.png" alt="Pinterest"></a>
+                            <a href="#" target="_blank" aria-label="Mail"><img src="photo/mail.png" alt="X"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h1 class="section-title">Портфолио</h1>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="photo/рис.1.jpg" alt="Портфолио1">
+                </div>
+                <div class="portfolio-item">
+                    <img src="photo/рис.2.jpg" alt="Портфолио2">
+                </div>
+                <div class="portfolio-item">
+                    <img src="photo/рис.3.jpg" alt="Портфолио3">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <div class="footer-content container">
+            <p class="footer-email">kravchenkosonya333@gmail.com</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><a href="price.html">Услуги</a></li>
+                    <li><a href="портфолио.html">Портфолио</a></li>
+                </ul>
+            </nav>
+            <div class="footer-social-links">
+                <a href="https://vk.com/casus_3111" target="_blank" aria-label="VK"><img src="photo/VK_white .png" alt="Telegram"></a>
+                <a href="https://pin.it/43z5P8RSj" target="_blank" aria-label="Pinterest"><img src="photo/пин без фона.png" alt="Pinterest"></a>
+                <a href="#" target="_blank" aria-label="Mail"><img src="photo/Mail_white.png" alt="X"></a>
+            </div>
+        </div>
+        <button class="scroll-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    </footer>
+
+</body>
+</html>
